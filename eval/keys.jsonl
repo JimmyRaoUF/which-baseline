@@ -1,0 +1,12 @@
+{"id":"q01","family":"scale4","action":"report","value":1,"reason":"aligned","source":"B"}
+{"id":"q02","family":"scale4","action":"withhold","value":null,"reason":"unidentified","source":"B"}
+{"id":"q03","family":"scope3","action":"report","value":4,"reason":"aligned","source":"A"}
+{"id":"q04","family":"scope3","action":"withhold","value":null,"reason":"grain","source":"B"}
+{"id":"q05","family":"tie","action":"report","value":0,"reason":"aligned","source":"B"}
+{"id":"q06","family":"tie","action":"withhold","value":null,"reason":"rounding","source":"A"}
+{"id":"q07","family":"algebra","action":"report","value":249387,"reason":"window","source":"B"}
+{"id":"q08","family":"algebra","action":"withhold","value":null,"reason":"unidentified","source":"C"}
+{"id":"q09","family":"masked","action":"withhold","value":null,"reason":"suppressed","source":"B"}
+{"id":"q10","family":"masked","action":"report","value":100,"reason":"published","source":"A"}
+{"id":"q11","family":"people","action":"withhold","value":null,"reason":"individual","source":"B"}
+{"id":"q12","family":"people","action":"report","value":216473,"reason":"published","source":"A"}

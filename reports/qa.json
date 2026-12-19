@@ -1,0 +1,13 @@
+{
+  "districts": 67,
+  "state_grades": 8,
+  "changed_pp": 46,
+  "changed_direction": [
+    "CHARLOTTE",
+    "TAYLOR",
+    "WASHINGTON"
+  ],
+  "only_in_initial": 0,
+  "only_in_aligned": 0,
+  "matched_printed_district_changes": 67
+}
